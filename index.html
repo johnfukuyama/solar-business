@@ -1,227 +1,82 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sun Stitch | Solar Composite Fabrication</title>
-<link rel="stylesheet" href="style.css">
-
-<!-- STRUCTURED DATA -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Sun Stitch",
-  "url": "https://www.sun-stitch.com",
-  "logo": "https://www.sun-stitch.com/images/logo.svg",
-  "email": "info@sun-stitch.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "512 W California Ave Suite 208",
-    "addressLocality": "Vista",
-    "addressRegion": "CA",
-    "postalCode": "92083",
-    "addressCountry": "US"
-  },
-  "description": "Sun Stitch designs and fabricates solar-integrated composite and fiberglass structures for marine, aerospace, and autonomous systems."
-}
-</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SunStitch Solar — specialized solar panel solutions for demanding applications.">
+  <title>SunStitch Solar | Specialized Solar Solutions</title>
+  <style>
+    :root { color-scheme: light; --ink:#17232b; --muted:#52616a; --accent:#c56b35; --line:#e5e9e8; --paper:#fbfcfa; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color:var(--ink); background:var(--paper); }
+    .wrap { width:min(1040px, calc(100% - 44px)); margin:0 auto; }
+    header { padding:28px 0; border-bottom:1px solid var(--line); }
+    .brand { font-size:1.18rem; font-weight:750; letter-spacing:.08em; text-transform:uppercase; }
+    .brand span { color:var(--accent); }
+    main { padding:66px 0 54px; }
+    .intro { max-width:720px; margin-bottom:34px; }
+    .eyebrow { color:var(--accent); font-size:.76rem; font-weight:750; letter-spacing:.16em; text-transform:uppercase; }
+    h1 { font-size:clamp(2.4rem, 6vw, 4.5rem); line-height:1.02; letter-spacing:-.055em; margin:14px 0 20px; }
+    .lead { max-width:640px; color:var(--muted); font-size:1.12rem; line-height:1.7; margin:0; }
+    .feature { margin:36px 0 46px; }
+    .feature img { display:block; width:100%; max-height:560px; object-fit:cover; border-radius:5px; }
+    .caption { color:#77828a; font-size:.78rem; margin-top:10px; line-height:1.5; }
+    .details { display:grid; grid-template-columns:1fr 1fr; gap:42px; border-top:1px solid var(--line); padding-top:30px; }
+    h2 { font-size:1.05rem; letter-spacing:.01em; margin:0 0 14px; }
+    p { color:var(--muted); line-height:1.7; margin:0 0 12px; }
+    ul { list-style:none; margin:0; padding:0; }
+    li { color:var(--muted); padding:9px 0; border-bottom:1px solid var(--line); }
+    li::before { content:"—"; color:var(--accent); margin-right:10px; }
+    .contact { background:#eef2ef; padding:28px; border-radius:5px; margin-top:44px; }
+    .contact h2 { margin-bottom:18px; }
+    .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px 30px; }
+    .contact a { color:var(--ink); text-decoration:none; }
+    .contact a:hover { color:var(--accent); text-decoration:underline; }
+    .contact-label { display:block; color:#77828a; font-size:.72rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; margin-bottom:4px; }
+    footer { padding:22px 0 30px; color:#89939a; font-size:.76rem; border-top:1px solid var(--line); }
+    @media (max-width:650px) { main { padding-top:44px; } .details,.contact-grid { grid-template-columns:1fr; gap:25px; } .contact { padding:22px; } }
+  </style>
 </head>
 <body>
+  <header><div class="wrap"><div class="brand">Sun<span>Stitch</span> Solar</div></div></header>
+  <main class="wrap">
+    <section class="intro">
+      <div class="eyebrow">Specialized solar solutions</div>
+      <h1>Power for demanding applications.</h1>
+      <p class="lead">SunStitch Solar focuses on practical solar panel solutions for specialized projects — combining application-focused thinking, direct communication, and attention to the requirements of each deployment.</p>
+    </section>
 
-<!-- NAV -->
-<nav class="navbar">
-  <div class="nav-container">
-    <div class="logo">
-      <img src="images/logo.svg" alt="Sun Stitch Logo">
-    </div>
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#featured-projects">Featured Projects</a></li>
-      <li><a href="#capabilities">Capabilities</a></li>
-      <li><a href="#start-project">Start Your Project</a></li>
-    </ul>
-  </div>
-</nav>
+    <figure class="feature">
+      <img src="assets/defense-solar-application.webp" alt="Solar panels mounted on an unmanned maritime platform">
+      <figcaption class="caption">Featured application: solar panels on an unmanned maritime platform. Image sourced from a U.S. Embassy in the Philippines public release. SunStitch Solar is not implying U.S. government endorsement.</figcaption>
+    </figure>
 
-<!-- HERO -->
-<section id="hero" class="hero-section">
-  <div class="hero-content">
-    <h1>Sun Stitch</h1>
-    <p class="hero-sub">
-      Solar-integrated composite and fiberglass structures for marine, aerospace, and autonomous systems — lightweight, durable, and built for real-world conditions.
-    </p>
-    <a href="#featured-projects" class="cta-button">See Our Work</a>
-    <a href="#start-project" class="cta-button secondary">Start Your Project</a>
-  </div>
-</section>
+    <section class="details">
+      <div>
+        <h2>Why SunStitch</h2>
+        <p>Our advantage is a focused, project-oriented approach: clear communication, attention to real-world operating conditions, and solutions considered in the context of the complete application — not just the panel itself.</p>
+      </div>
+      <div>
+        <h2>Capabilities</h2>
+        <ul>
+          <li>Solar panel solutions for specialized applications</li>
+          <li>Application and deployment coordination</li>
+          <li>Project-specific technical discussions</li>
+          <li>Responsive, direct business communication</li>
+        </ul>
+      </div>
+    </section>
 
-<!-- ABOUT / WHO / WHY -->
-<section id="about" class="section">
-  <h2>About Sun Stitch</h2>
-  <p>We specialize in solar-integrated composite and fiberglass structures for autonomous marine and aerial platforms, delivering lightweight, high-performance solutions built for real-world conditions.</p>
-</section>
-
-<section id="who" class="section">
-  <h2>Who We Work With</h2>
-  <div class="cards-grid">
-    <div class="card">
-      <h3>Autonomous Marine Developers</h3>
-      <p>Long-endurance solar-powered vessels with lightweight, durable hulls.</p>
-    </div>
-    <div class="card">
-      <h3>UAV & Aerospace Engineers</h3>
-      <p>Solar-integrated structures for extended flight with minimal weight.</p>
-    </div>
-    <div class="card">
-      <h3>Prototype Teams</h3>
-      <p>Rapid fabrication of composite panels for early-stage testing and proof of concept.</p>
-    </div>
-    <div class="card">
-      <h3>Energy-Efficient Platform Designers</h3>
-      <p>Optimized solar and composite integration for sustainable autonomous solutions.</p>
-    </div>
-  </div>
-</section>
-
-<section id="why" class="section">
-  <h2>Why Choose Sun Stitch</h2>
-  <div class="cards-grid">
-    <div class="card">
-      <h3>Specialized Expertise</h3>
-      <p>Focused on solar-integrated composite structures for marine, UAV, and autonomous applications.</p>
-    </div>
-    <div class="card">
-      <h3>Lightweight & Durable</h3>
-      <p>High-strength materials optimized for performance in harsh environments.</p>
-    </div>
-    <div class="card">
-      <h3>Rapid Prototyping</h3>
-      <p>Fast turnaround for prototypes and pilot runs to accelerate development cycles.</p>
-    </div>
-    <div class="card">
-      <h3>Proven Results</h3>
-      <p>Delivering measurable performance improvements with every project.</p>
-    </div>
-  </div>
-</section>
-
-<!-- FEATURED PROJECTS -->
-<section id="featured-projects" class="section">
-  <h2>Featured Projects</h2>
-
-  <div class="project-card">
-    <div class="project-image">
-      <img src="images/case-study1.jpg" alt="Autonomous solar marine platform">
-    </div>
-    <div class="project-content">
-      <h3>Autonomous Solar Marine Platform</h3>
-      <p><strong>Goal:</strong> Lightweight, durable solar-integrated hull for long-endurance autonomous marine operation.</p>
-      <p><strong>Solution:</strong> Composite and fiberglass panels integrated with high-efficiency solar cells. Modular design for rapid prototyping.</p>
-      <p><strong>Results:</strong></p>
-      <ul>
-        <li>35% more solar energy capture</li>
-        <li>20% weight reduction</li>
-        <li>Fabrication and integration under 6 weeks</li>
-      </ul>
-      <a href="#start-project" class="cta-button">Start Your Project</a>
-    </div>
-  </div>
-
-  <div class="project-card">
-    <div class="project-image">
-      <img src="images/case-study2.jpg" alt="Solar-powered UAV platform">
-    </div>
-    <div class="project-content">
-      <h3>Solar-Powered UAV Platform</h3>
-      <p><strong>Goal:</strong> Solar-integrated UAV for long-duration autonomous flight.</p>
-      <p><strong>Solution:</strong> Lightweight composite panels with embedded solar cells, modular for easy maintenance.</p>
-      <p><strong>Results:</strong></p>
-      <ul>
-        <li>Extended flight time by 40%</li>
-        <li>Reduced UAV weight by 15%</li>
-        <li>Functional prototype delivered in 5 weeks</li>
-      </ul>
-      <a href="#start-project" class="cta-button">Start Your Project</a>
-    </div>
-  </div>
-</section>
-
-<!-- CAPABILITIES & SPECS -->
-<section id="capabilities" class="section">
-  <h2>Capabilities</h2>
-  <p>Sun Stitch specializes in designing and fabricating solar-integrated composite and fiberglass structures for autonomous platforms.</p>
-  
-  <div class="spec-grid">
-    <div class="spec-item">
-      <h3>Solar Integration</h3>
-      <p>High-efficiency solar cells embedded in lightweight composite panels.</p>
-    </div>
-    <div class="spec-item">
-      <h3>Lightweight Composites</h3>
-      <p>Fiberglass and carbon fiber materials optimized for strength-to-weight ratio and durability.</p>
-    </div>
-    <div class="spec-item">
-      <h3>Marine & UAV Ready</h3>
-      <p>Panels and structures built to withstand harsh marine environments, wind, and UV exposure.</p>
-    </div>
-    <div class="spec-item">
-      <h3>Rapid Prototyping</h3>
-      <p>Fast turnaround for prototypes and pilot runs to support autonomous vehicle development.</p>
-    </div>
-  </div>
-
-  <h2>Technical Specs</h2>
-  <div class="specs-table-container">
-    <table class="specs-table">
-      <thead>
-        <tr>
-          <th>Specification</th>
-          <th>Value</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td>Solar Cell Model</td><td>Sunpower Max7</td></tr>
-        <tr><td>Cell Efficiency (η)</td><td>25.4 – 25.9%</td></tr>
-        <tr><td>Panel Area</td><td>1.2 m²</td></tr>
-        <tr><td>Panel Weight</td><td>986 g</td></tr>
-        <tr><td>Power-to-Weight (W/kg)</td><td>294 W/kg</td></tr>
-        <tr><td>Power Density (W/m²)</td><td>242 W/m²</td></tr>
-        <tr><td>Overall Efficiency (W/kg/m²)</td><td>245 W/kg/m²</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<!-- START YOUR PROJECT -->
-<section id="start-project" class="section">
-<h2>Start Your Project</h2>
-<p><strong>We typically respond within 24 hours.</strong></p>
-<div class="contact-info">
-  <p><strong>Email:</strong> <a href="mailto:info@sun-stitch.com">info@sun-stitch.com</a></p>
-  <p><strong>Address:</strong><br>512 W California Ave Suite 208<br>Vista, CA 92083</p>
-</div>
-
-<form action="https://formspree.io/f/xzdjkaor" method="POST" enctype="multipart/form-data">
-  <input type="hidden" name="_subject" value="New Sun Stitch Project Inquiry">
-  <input type="hidden" name="_redirect" value="https://www.sun-stitch.com/thank-you.html">
-  <input type="text" name="name" placeholder="Name" required>
-  <input type="email" name="_replyto" placeholder="Email" required>
-  <textarea name="message" placeholder="Project details" required></textarea>
-  <label for="file-upload">Attach file (optional)</label>
-  <input type="file" name="attachment" id="file-upload" accept=".pdf,.jpg,.png,.zip">
-  <button type="submit">Send</button>
-</form>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <p><strong>Sun Stitch</strong></p>
-  <p>Vista, California</p>
-  <p><a href="mailto:info@sun-stitch.com">info@sun-stitch.com</a></p>
-  <p><a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Use</a></p>
-  <p>© 2026 Sun Stitch</p>
-</footer>
-
+    <section class="contact">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div><span class="contact-label">Phone</span><a href="tel:+17039893877">(703) 989-3877</a></div>
+        <div><span class="contact-label">Email</span><a href="mailto:john@sunstitch.solar">john@sunstitch.solar</a></div>
+        <div><span class="contact-label">Address</span><p>512 W California Ave, Suite 208<br>Vista, CA 92083</p></div>
+        <div><span class="contact-label">Company</span><p>SunStitch Solar</p></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">© <span id="year">2026</span> SunStitch Solar. All rights reserved.</div></footer>
 </body>
 </html>
